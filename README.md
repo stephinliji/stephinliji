@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/stephinliji">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00BFFF&center=true&width=435&lines=Hi+there%2C+I'm+Stephin+Liji!;I'm+a+Machine+Learning+Engineer;I'm+a+Lifelong+Learner;I'm+a+Tech+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00BFFF&center=true&width=435&lines=Hello%2C+I'm+Stephin+Liji!;I'm+a+ML+Engineer;I'm+a+Lifelong+Learner;I'm+a+Tech+Enthusiast" alt="Typing SVG" />
   </a>
 </div>
 
@@ -16,14 +16,8 @@
   <a href="https://www.linkedin.com/in/stephin-liji-37673926a" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://twitter.com/[your-twitter-handle]" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>
   <a href="mailto:stephinlijikochankal@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://[your-portfolio-website.com]">
-    <img src="https://img.shields.io/badge/Portfolio-343A40?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
   </a>
 </p>
 
