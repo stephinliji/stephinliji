@@ -45,25 +45,9 @@
 <!-- Dynamic radar chart (QuickChart) — adjust values as you like -->
 <p align="center">
   <img alt="Skills Radar" width="520"
-    src="https://quickchart.io/chart?c={
-      type:'radar',
-      data:{
-        labels:['ML','DL','Data Wrangling','MLOps','LLMs','Frontend','APIs','DevOps'],
-        datasets:[{
-          label:'Proficiency',
-          data:[85,80,88,70,82,65,78,72],
-          fill:true,
-          backgroundColor:'rgba(75,141,181,0.2)',
-          borderColor:'rgba(75,141,181,1)',
-          pointBackgroundColor:'rgba(75,141,181,1)'
-        }]
-      },
-      options:{
-        plugins:{legend:{display:false}},
-        scales:{r:{angleLines:{display:false}, suggestedMin:0, suggestedMax:100, grid:{color:'rgba(0,0,0,0.08)'}}}
-      }
-    }"/>
+    src="https://quickchart.io/chart?version=3&c=%7B%22type%22%3A%22radar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22ML%22%2C%22DL%22%2C%22Data%20Wrangling%22%2C%22MLOps%22%2C%22LLMs%22%2C%22Frontend%22%2C%22APIs%22%2C%22DevOps%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Proficiency%22%2C%22data%22%3A%5B85%2C80%2C88%2C70%2C82%2C65%2C78%2C72%5D%2C%22fill%22%3Atrue%2C%22backgroundColor%22%3A%22rgba%2875%2C141%2C181%2C0.75%29%22%2C%22borderColor%22%3A%22rgba%28255%2C255%2C255%2C1%29%22%2C%22borderWidth%22%3A2%2C%22pointBackgroundColor%22%3A%22rgba%28255%2C255%2C255%2C1%29%22%2C%22pointRadius%22%3A5%7D%5D%7D%2C%22options%22%3A%7B%22plugins%22%3A%7B%22legend%22%3A%7B%22display%22%3Afalse%7D%7D%2C%22scales%22%3A%7B%22r%22%3A%7B%22angleLines%22%3A%7B%22color%22%3A%22rgba%28255%2C255%2C255%2C0.12%29%22%7D%2C%22grid%22%3A%7B%22color%22%3A%22rgba%28255%2C255%2C255%2C0.12%29%22%7D%2C%22pointLabels%22%3A%7B%22color%22%3A%22white%22%2C%22font%22%3A%7B%22size%22%3A13%2C%22family%22%3A%22Arial%22%2C%22weight%22%3A%22700%22%7D%7D%2C%22suggestedMin%22%3A0%2C%22suggestedMax%22%3A100%2C%22ticks%22%3A%7B%22color%22%3A%22rgba%28255%2C255%2C255%2C0.6%29%22%2C%22backdropColor%22%3A%22rgba%280%2C0%2C0%2C0%29%22%7D%7D%7D%7D%7D" />
 </p>
+
 
 <!-- Collapsible detail for libraries, preserving your original list -->
 <details>
