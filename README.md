@@ -1,80 +1,175 @@
+<!-- Centered header with animated banner (local GIF). If you don't have a GIF yet, uncomment the Capsule alternative below. -->
+<p align="center">
+  <img src="assets/banner.gif" alt="Animated Banner: Stephin Liji" width="100%" />
+</p>
+
+<!-- 🌊 Minimal gradient wave divider (SVG image service) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9BE7FF,100:F5F7FA&height=80&section=footer&animation=fadeIn" width="100%" />
+</p>
+
 <div align="center">
-  <a href="https://github.com/stephinliji">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00BFFF&center=true&width=435&lines=Hello%2C+I'm+Stephin+Liji!;I'm+a+ML+Engineer;I'm+a+Lifelong+Learner;I'm+a+Tech+Enthusiast" alt="Typing SVG" />
+
+<!-- Typing headline -->
+<a href="https://github.com/stephinliji">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2200&pause=600&color=4B8DB5&center=true&vCenter=true&width=620&lines=Hello%2C+I'm+Stephin+Liji!;Machine+Learning+Engineer;Lifelong+Learner;Tech+Enthusiast" alt="Typing Intro" />
+</a>
+
+<!-- Subheading -->
+<p><em>I'm a passionate <b>Machine Learning Engineer</b> from <b>Kannur, Kerala, India</b> who loves building innovative solutions and learning new tech.</em></p>
+
+<!-- Socials -->
+<p>
+  <a href="https://www.linkedin.com/in/stephin-liji-37673926a" title="Connect on LinkedIn">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
+  <a href="mailto:stephinlijikochankal@gmail.com" title="Email me">
+    <img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
+
 </div>
 
+<!-- Section divider -->
 <p align="center">
-  <em>I'm a passionate <b>Machine Learning Engineer</b> from <b>Kannur, Kerala, India</b> with a love for developing innovative solutions and learning new technologies.</em>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F7FA,100:9BE7FF&height=60&section=header" width="100%" />
 </p>
 
----
+## 🧰 Tech Stack — Badges & Visuals
 
-### 📬 Connect With Me
+<!-- Skill icons (compact, pastel vibe) -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,keras,sklearn,python,pandas,numpy,opencv,langchain,faiss,react,ts,fastapi,flask,tailwind,docker,git,github,aws,bash&perline=10" alt="Skills" />
+</p>
+
+<!-- Dynamic radar chart (QuickChart) — adjust values as you like -->
+<p align="center">
+  <img alt="Skills Radar" width="520"
+    src="https://quickchart.io/chart?c={
+      type:'radar',
+      data:{
+        labels:['ML','DL','Data Wrangling','MLOps','LLMs','Frontend','APIs','DevOps'],
+        datasets:[{
+          label:'Proficiency',
+          data:[85,80,88,70,82,65,78,72],
+          fill:true,
+          backgroundColor:'rgba(75,141,181,0.2)',
+          borderColor:'rgba(75,141,181,1)',
+          pointBackgroundColor:'rgba(75,141,181,1)'
+        }]
+      },
+      options:{
+        plugins:{legend:{display:false}},
+        scales:{r:{angleLines:{display:false}, suggestedMin:0, suggestedMax:100, grid:{color:'rgba(0,0,0,0.08)'}}}
+      }
+    }"/>
+</p>
+
+<!-- Collapsible detail for libraries, preserving your original list -->
+<details>
+  <summary><b>See full libraries & tools</b></summary>
+
+**Machine Learning & Data Science:** TensorFlow · Keras · Scikit‑Learn · LangChain · Pandas · NumPy · YOLOv8 · ChromaDB · FAISS  
+**Web & APIs:** React · TypeScript · FastAPI · Flask · Tailwind CSS  
+**DevOps & Tools:** Git · GitHub · Docker · GitHub Actions · AWS · Shell/Bash
+
+</details>
+
+<!-- Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=E3F2FD&height=2&section=footer" width="60%" />
+</p>
+
+## 📈 Live GitHub Stats
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/stephin-liji-37673926a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <!-- Main stats -->
+  <img height="165" alt="GitHub Stats"
+       src="https://github-readme-stats.vercel.app/api?username=stephinliji&show_icons=true&hide_border=true&theme=transparent&title_color=2A628F&icon_color=2A628F&text_color=2A2A2A" />
+  <!-- Top languages -->
+  <img height="165" alt="Top Languages"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=stephinliji&layout=compact&hide_border=true&theme=transparent&title_color=2A628F&text_color=2A2A2A" />
+</p>
+
+<p align="center">
+  <!-- Streak -->
+  <img alt="GitHub Streak"
+       src="https://streak-stats.demolab.com?user=stephinliji&hide_border=true&mode=weekly&date_format=j%20M%5B%20Y%5D&sideNums=2A628F&currStreakNum=2A628F&fire=2A628F&ring=2A628F&currStreakLabel=2A628F&sideLabels=2A628F&background=FFFFFF00" />
+</p>
+
+<p align="center">
+  <!-- Activity Graph -->
+  <img alt="Contribution Graph"
+       src="https://github-readme-activity-graph.vercel.app/graph?username=stephinliji&bg_color=FFFFFF00&color=2A628F&line=2A628F&point=2A628F&area=true&hide_border=true" />
+</p>
+
+<!-- Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=E3F2FD&height=2&section=footer" width="60%" />
+</p>
+
+## ⭐ Featured Project
+
+<p align="center">
+  <a href="https://github.com/stephinliji/FIXBOT" title="Open FIXBOT repo">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=stephinliji&repo=FIXBOT&theme=transparent&hide_border=true&title_color=2A628F&text_color=2A2A2A&icon_color=2A628F" alt="FIXBOT Repo Card">
   </a>
-  <a href="mailto:stephinlijikochankal@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+</p>
+
+<p align="center">
+  <!-- GIF preview (add your own short demo to /assets) -->
+  <img src="assets/fixbot-demo.gif" alt="FIXBOT Demo" width="720">
+</p>
+
+<p align="center">
+  FIXBOT is your AI-powered guide to DIY electronics repair—step-by-step instructions to fix household devices, save money, and reduce e‑waste, with a special focus on Indian homes.
+</p>
+
+<details>
+  <summary><b>What’s inside FIXBOT?</b></summary>
+
+- 🧭 Smart troubleshooting flows for Indian households  
+- 🧠 LLM‑aided guidance (text + future image/video analysis)  
+- 🧩 Modular backend (FastAPI/Flask) with clean UI hooks  
+- 🔧 Planned YOLOv8/CLIP integration for vision tasks  
+- ♻️ Focus on safety, clarity, and e‑waste reduction
+
+</details>
+
+<!-- Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9BE7FF,100:F5F7FA&height=70&section=footer&animation=fadeIn" width="100%" />
+</p>
+
+## 🎯 Quick Links
+
+<p align="center">
+  <a href="https://github.com/stephinliji" title="My GitHub">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/stephinliji?tab=repositories" title="Repositories">
+    <img alt="Repos" src="https://img.shields.io/badge/Repositories-2A628F.svg?style=for-the-badge&logo=readme&logoColor=white">
+  </a>
+  <a href="mailto:stephinlijikochankal@gmail.com" title="Email">
+    <img alt="Email" src="https://img.shields.io/badge/Contact-4B8DB5.svg?style=for-the-badge&logo=minutemailer&logoColor=white">
   </a>
 </p>
 
----
-
-### 💻 My Tech Stack
-
+<!-- Optional fun widget: Spotify (replace UID) -->
+<!--
 <p align="center">
-  <strong>Machine Learning & Data Science:</strong><br>
-  <a href="https://www.tensorflow.org" target="_blank"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"></a>
-  <a href="https://keras.io/" target="_blank"><img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"></a>
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"></a>
-  <a href="https://www.langchain.com/" target="_blank"><img src="https://img.shields.io/badge/LangChain-15A164?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"></a>
-  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"></a>
-  <a href="https://numpy.org/" target="_blank"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"></a>
-  <a href="https://github.com/ultralytics/yolov8" target="_blank"><img src="https://img.shields.io/badge/YOLOv8-00BFFF?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLOv8"></a>
-  <a href="https://www.trychroma.com/" target="_blank"><img src="https://img.shields.io/badge/ChromaDB-5B2682?style=for-the-badge&logo=chroma&logoColor=white" alt="ChromaDB"></a>
-  <a href="https://faiss.ai/" target="_blank"><img src="https://img.shields.io/badge/FAISS-0078D7?style=for-the-badge&logo=facebook&logoColor=white" alt="FAISS"></a>
-  <br><strong>Web Development & API:</strong><br>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"></a>
-  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"></a>
-  <br><strong>DevOps & Tools:</strong><br>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/GIT-E84D31?style=for-the-badge&logo=git&logoColor=white" alt="GIT"></a>
-  <a href="https://github.com" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"></a>
-  <a href="https://github.com/features/actions" target="_blank"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions"></a>
-  <a href="https://aws.amazon.com" target="_blank"><img src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"></a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell/Bash"></a>
+  <img src="https://spotify-github-profile.vercel.app/api/view?uid=YOUR_SPOTIFY_UID&cover_image=true&theme=default&show_offline=false&background_color=ffffff&bar_color_cover=false" />
+</p>
+-->
+
+<!-- Footer counters -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=stephinliji&color=2A628F&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </p>
 
----
-
-### 📊 My GitHub Stats
-
+<!--
+Alt banner option (commented): Use Capsule if no local GIF
 <p align="center">
-  <a href="https://github.com/stephinliji">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=stephinliji&show_icons=true&theme=dracula&rank_icon=github&count_private=true" alt="stephinliji's GitHub stats" />
-  </a>
-  <a href="https://github.com/stephinliji">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stephinliji&layout=compact&theme=dracula" alt="stephinliji's top languages" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=Stephin%20Liji&fontColor=2A628F&color=F5F7FA&animation=fadeIn&desc=ML%20Engineer%20%7C%20Tech%20Enthusiast&descAlignY=70&descAlign=50" width="100%"/>
 </p>
-
----
-
-### ⭐ My Favorite Project
-
-<p align="center">
-  <a href="https://github.com/stephinliji/FIXBOT" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=stephinliji&repo=FIXBOT&theme=dracula" alt="FIXBOT Project">
-  </a>
-</p>
-<p align="center">
-  FIXBOT is your AI-powered guide to DIY electronics repair! Get easy, step-by-step instructions to fix household devices, save money, and reduce e-waste, with a special focus on Indian homes.
-</p>
-
----
+-->
