@@ -1,6 +1,6 @@
-<!-- Upload this file and the assets/ folder to stephinliji/stephinliji. -->
+<!-- Artwork files are stored alongside this README in the repository root. -->
 <p align="center">
-  <img src="assets/generative-banner.gif" width="100%" alt="Stephin Liji — Generative AI Specialist. Turning human ideas into intelligent systems. An abstract generative sculpture moves slowly beside the headline." />
+  <img src="generative-banner.gif" width="100%" alt="Stephin Liji — Generative AI Specialist. Turning human ideas into intelligent systems. An abstract generative sculpture moves slowly beside the headline." />
 </p>
 
 <p align="center">
@@ -19,11 +19,11 @@ I'm **Stephin Liji**, a machine learning engineer from **Kannur, Kerala, India**
 My approach: understand the problem, make the interaction clear, and build something worth using.
 
 <p>
-  <a href="https://www.linkedin.com/in/stephin-liji-37673926a"><img src="assets/linkedin.svg" height="40" alt="Connect with Stephin on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/stephin-liji-37673926a"><img src="linkedin.svg" height="40" alt="Connect with Stephin on LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:stephinlijikochankal@gmail.com"><img src="assets/email.svg" height="40" alt="Email Stephin" /></a>
+  <a href="mailto:stephinlijikochankal@gmail.com"><img src="email.svg" height="40" alt="Email Stephin" /></a>
   &nbsp;
-  <a href="https://github.com/stephinliji?tab=repositories"><img src="assets/repositories.svg" height="40" alt="Explore Stephin's repositories" /></a>
+  <a href="https://github.com/stephinliji?tab=repositories"><img src="repositories.svg" height="40" alt="Explore Stephin's repositories" /></a>
 </p>
 
 <br />
@@ -31,7 +31,7 @@ My approach: understand the problem, make the interaction clear, and build somet
 ## 01 / Selected work
 
 <a href="https://github.com/stephinliji/FIXBOT">
-  <img src="assets/fixbot-cover.png" width="100%" alt="FIXBOT — AI-powered device repair. Turn a device problem into a structured troubleshooting guide. Built with Mixtral, YOLOv8, Flask, React, and TypeScript." />
+  <img src="fixbot-cover.png" width="100%" alt="FIXBOT — AI-powered device repair. Turn a device problem into a structured troubleshooting guide. Built with Mixtral, YOLOv8, Flask, React, and TypeScript." />
 </a>
 
 ### FIXBOT — AI-powered device repair
@@ -80,5 +80,5 @@ I'm interested in conversations about **Generative AI, practical ML, and thought
 <br />
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Stephin Liji / Generative AI Specialist / Kannur, India" />
+  <img src="footer.svg" width="100%" alt="Stephin Liji / Generative AI Specialist / Kannur, India" />
 </p>
